@@ -35,10 +35,10 @@ Messages can be related to the following topics :
 * **40** timestamps
 * **50** audio data
     * **51** audio codecs
- * **60** video data
+* **60** video data
     * **61** video codecs
- * **70** metadata
- * **80** AMF data
+* **70** metadata
+* **80** AMF data
     * **81** keyframes
     * **82** cue points
 
